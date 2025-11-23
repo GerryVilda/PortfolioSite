@@ -1,0 +1,111 @@
+@{
+    ViewData["Title"] = "Portfolio";
+}
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="hero-image">
+        <img src="~/images/profile.jpg" alt="Catherine Buhayan" />
+    </div>
+    <div class="hero-text">
+        <h1>Hi! I AM CATHERINE R. BUHAYAN</h1>
+        <p>A BMMA (Bachelors of Science in Multimedia) Student at STI Santa rosa</p>
+        <button class="btn-download">DOWNLOAD CV</button>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section about-section">
+    <h2>About me</h2>
+    <p class="about-text">
+        An aspiring Multimedia artist currently studying at STI Santa Rosa, skilled in digital design, Editing, and
+        visual communication. I bring creativity, attention to detail, and a strong desire to learn and grow in the
+        multimedia field.
+    </p>
+
+    <div class="exp-ed-container">
+        <div class="exp-ed-title">EXPERIENCE</div>
+        <div class="card-row">
+            <div class="card-year">
+                2020 -2021<br />Twitter
+            </div>
+            <div class="card-detail">
+                Managed an online photocard shop on Twitter, handling product listings, customer inquires, and secure
+                transactions.
+            </div>
+        </div>
+
+        <div class="exp-ed-title">EDUCATION</div>
+
+        <div class="card-row">
+            <div class="card-year">
+                2024 - Current<br />STI
+            </div>
+            <div class="card-detail">
+                Studying Multimedia at STI, building competencies in visual design and multimedia software.
+            </div>
+        </div>
+
+        <div class="card-row">
+            <div class="card-year">
+                2023 - 2024<br />Adamson University
+            </div>
+            <div class="card-detail">
+                Architecture student at Adamson University, gaining hands-on experience in architectural design, visual
+                rendering, and space planning.
+            </div>
+        </div>
+
+        <div class="card-row">
+            <div class="card-year">
+                2021 - 2023<br />Lyceum of Alabang
+            </div>
+            <div class="card-detail">
+                Completed Grades 11 and 12 at Lyceum of Alabang, developing academic discipline, collaboration skills,
+                and consistent academic dedication.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects/Skills Section -->
+<section id="projects" class="skills-section">
+    <h2>Certificates</h2>
+    <br />
+    <h2>Skills</h2>
+    <br />
+    <h3>SOFTWARE SKILLS</h3>
+    <div class="software-logos">
+        <img src="~/images/ps.png" alt="Photoshop" />
+        <img src="~/images/lr.png" alt="Lightroom" />
+        <img src="~/images/canva.png" alt="Canva" />
+        <img src="~/images/excel.png" alt="Excel" />
+        <img src="~/images/blender.png" alt="Blender" />
+        <img src="~/images/ae.png" alt="After Effects" />
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <h2>CONTACT ME</h2>
+    <div class="contact-container">
+        <div class="contact-form">
+            <form method="post">
+                <label for="name">Name:</label>
+                <input id="name" name="name" type="text" required />
+                
+                <label for="email">Email:</label>
+                <input id="email" name="email" type="email" required />
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div class="contact-icons">
+            <img src="~/images/mail.png" alt="Email" />
+            <img src="~/images/instagram.png" alt="Instagram" />
+        </div>
+    </div>
+</section>
